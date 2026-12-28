@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f0f0f0;
+  --foreground: #262627;
+  --accent: #c4f041;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --font-display: var(--font-marcellus);
+  --font-sans: var(--font-geist), sans-serif;
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+.grid-frame {
+  background-image:
+    linear-gradient(to right, #e6e6e2 1px, transparent 1px),
+    linear-gradient(to bottom, #e6e6e2 1px, transparent 1px) !important;
+  background-size: 100px 100px !important;
+}
